@@ -1,0 +1,7 @@
+{
+  "name": "Battery Dost Inventory Dashboard",
+  "description": "शक्ति हमारी, कमाई आपकी - Official internal inventory record system for Battery Dost station operators.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
